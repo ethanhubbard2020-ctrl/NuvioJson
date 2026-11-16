@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.0.0 (Full)",
+          "date": "2026-11-16",
+          "localizedDescription": "# Nuvio Enhanced 1.0.0\r\n\r\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\r\n\r\nThis is the first stable release. It has additional features and fixes from 0.6.13-beta:\r\n- feat(player): use the chosen More Like This source for end-of-movie pic",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.0.0/nuvio-1.0.0-enhanced-release.ipa",
+          "size": 75657908
+        },
+        {
           "version": "0.6.13-beta (Full)",
           "date": "2026-11-15",
           "localizedDescription": "- fix(app): log the mapped network condition after the upstream merge @luqmanfadlli \r\n- fix(details): apply the Simkl More Like This source @luqmanfadlli\r\n- feat(grid): show 6 posters per row in landscape, 7 on tablets @luqmanfadlli\r\n- fix(ios): keep the folder header below the landscape native bar ",
@@ -218,13 +225,6 @@
           "localizedDescription": "- feat(updater): add stable and beta update channels @tapframe\r\n- feat(tmdb): add personal API key override with credential sync @tapframe\r\n- feat(details): parse addon episode runtimes @tapframe\r\n- Use addon imdb_id as fallback for non-IMDB content enrichment (#1966) @skoruppa\r\n- fix(settings): kee",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.22/Nuvio-v0.4.22-Enhanced.ipa",
           "size": 66450409
-        },
-        {
-          "version": "0.4.21 (Full)",
-          "date": "2026-09-16",
-          "localizedDescription": "- fix(home): match continue watching badge colors to tv @tapframe\r\n- perf(navigation): reduce root tab switch stalls @tapframe\r\n- Add TVDB anime ID preference to avoid per-season IMDB splits (#1952) @skoruppa\r\n- Revert \"perf(navigation): reduce tab switch animation stalls\" @tapframe\r\n- fix(player): ",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.21/Nuvio-v0.4.21-Enhanced.ipa",
-          "size": 66287229
         }
       ]
     }
