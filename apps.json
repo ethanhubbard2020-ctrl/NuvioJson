@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.3 (Full)",
+          "date": "2026-11-22",
+          "localizedDescription": "## 1.1.0-beta.3 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 0216de6a9 fix(player): sample the video less often and drop sudden dark frames for control glass (#424) @luqmanfadlli  \r\n- 2aa26e811 fix(player): skip video frame glass for HDR video on Android (#424) @luqmanfadlli  \r\n- 0e4db4b73 fix(collectio",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.3/nuvio-1.1.0-beta.3-enhanced-release.ipa",
+          "size": 77920396
+        },
+        {
           "version": "1.1.0-beta.2 (Full)",
           "date": "2026-11-18",
           "localizedDescription": "## 1.1.0-beta.2 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 38351e305 fix(ios): copy finished downloads when moving them is not allowed (#411) @luqmanfadlli  \r\n- 2466b2e46 feat(streams): rank streams by the preferred audio languages @luqmanfadlli  \r\n- d80390c58 fix(streams): aim smart ranking at what t",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(details): keep the hero blend layer below the content @luqmanfadlli\r\n- feat(player): show seek, volume, and brightness values in the new layout @luqmanfadlli\r\n- fix(home): prevent hero flash when cycling @tapframe\r\n- i18n(el): translate new 0.4.24 strings and refresh stale ones @nosvasedis\r\n- ",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.25-beta/Nuvio-0.4.25-Enhanced.ipa",
           "size": 66955980
-        },
-        {
-          "version": "0.4.24-beta (Full)",
-          "date": "2026-09-18",
-          "localizedDescription": "- feat(trailers): let each hero trailer start with sound @luqmanfadlli\r\n- fix(ios): open the downloads folder in Files @luqmanfadlli\r\n- feat(downloads): add an optional download button to the details screen @luqmanfadlli\r\n- fix(player): remove extra bottom padding on ios @tapframe\r\n- fix(player): re",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.24-beta/Nuvio-0.4.24-Enhanced.ipa",
-          "size": 66911481
         }
       ]
     }
