@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.4 (Full)",
+          "date": "2026-11-28",
+          "localizedDescription": "## 1.1.0-beta.4 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- f2c471d4e feat(player): let users hide the Ends at time in Player Interface settings @luqmanfadlli  \r\n- fab11c74a feat(subtitles): draw the subtitle background behind each line, with a toggle for one box around the whole subtitle @luqmanfadlli",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.4/nuvio-1.1.0-beta.4-enhanced-release.ipa",
+          "size": 91457767
+        },
+        {
           "version": "1.1.0-beta.3 (Full)",
           "date": "2026-11-22",
           "localizedDescription": "## 1.1.0-beta.3 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 0216de6a9 fix(player): sample the video less often and drop sudden dark frames for control glass (#424) @luqmanfadlli  \r\n- 2aa26e811 fix(player): skip video frame glass for HDR video on Android (#424) @luqmanfadlli  \r\n- 0e4db4b73 fix(collectio",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(merge): keep source pinning in the shared provider filter row @luqmanfadlli\r\n- feat(downloads): show the download button by default @luqmanfadlli\r\n- fix(navigation): keep the iPad floating bar on the tab that is showing @luqmanfadlli\r\n- feat(navigation): bring the jelly floating nav bar to iPa",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.26-beta/Nuvio-0.4.26-Enhanced.ipa",
           "size": 67100856
-        },
-        {
-          "version": "0.4.25-beta (Full)",
-          "date": "2026-09-19",
-          "localizedDescription": "- fix(details): keep the hero blend layer below the content @luqmanfadlli\r\n- feat(player): show seek, volume, and brightness values in the new layout @luqmanfadlli\r\n- fix(home): prevent hero flash when cycling @tapframe\r\n- i18n(el): translate new 0.4.24 strings and refresh stale ones @nosvasedis\r\n- ",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.4.25-beta/Nuvio-0.4.25-Enhanced.ipa",
-          "size": 66955980
         }
       ]
     }
