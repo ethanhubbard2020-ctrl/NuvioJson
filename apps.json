@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.6 (Full)",
+          "date": "2026-12-09",
+          "localizedDescription": "## 1.1.0-beta.6 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 0fcb7dc1f feat(plugins): add a provider test page @luqmanfadlli  \r\n- 1837eaf36 fix(player-ios): keep Metal layer changes off mpv's render thread @luqmanfadlli  \r\n- 1ac93c064 fix(player-ios): stop stuck loads and warn on critically low memory @",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.6/nuvio-1.1.0-beta.6-enhanced-release.ipa",
+          "size": 97901485
+        },
+        {
           "version": "1.1.0-beta.5 (Full)",
           "date": "2026-12-05",
           "localizedDescription": "## 1.1.0-beta.5 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 488ab5eaf fix(player): keep the app background out of player control glass @luqmanfadlli  \r\n- 1ae6d3227 fix(ios): send URL credentials as basic auth @luqmanfadlli  \r\n- bcff73f83 i18n(player): move the Anime4K preset strings to their own files ",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix: MDBList login @luqmanfadlli \r\n- fix(player): time the movie recommendations to the last two minutes @luqmanfadlli\r\n- fix(navigation): keep the tab bar on Settings sub-pages @luqmanfadlli\r\n- feat(navigation): inline labels on the tablet floating pill @luqmanfadlli\r\n- fix(ios): fix Live TV visi",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.1-beta/Nuvio-0.5.1-Enhanced.ipa",
           "size": 68031189
-        },
-        {
-          "version": "0.5.0-beta (Full)",
-          "date": "2026-09-22",
-          "localizedDescription": "- fix(ios): end the downloads Live Activity background task on the main actor @luqmanfadlli\r\n- feat(player): snooze the movie recommendation card for a minute on dismiss @luqmanfadlli\r\n- feat(player): suggest More Like This titles at the end of a movie @luqmanfadlli\r\n- fix(library): load and persist",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.0-beta/Nuvio-0.5.0-Enhanced.ipa",
-          "size": 67967466
         }
       ]
     }
