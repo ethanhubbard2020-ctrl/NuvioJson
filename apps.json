@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.7 (Full)",
+          "date": "2026-12-11",
+          "localizedDescription": "## 1.1.0-beta.7 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- a39fbe9a0 fix(player-ios): keep every Metal layer change off mpv's video thread @luqmanfadlli  \r\n- e2a371ca4 fix(cloud): list each WebDAV video once @luqmanfadlli  \r\n- bf0cf9882 feat(library): list WebDAV servers in the Cloud library @luqmanfa",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.7/nuvio-1.1.0-beta.7-enhanced-release.ipa",
+          "size": 98027691
+        },
+        {
           "version": "1.1.0-beta.6 (Full)",
           "date": "2026-12-09",
           "localizedDescription": "## 1.1.0-beta.6 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 0fcb7dc1f feat(plugins): add a provider test page @luqmanfadlli  \r\n- 1837eaf36 fix(player-ios): keep Metal layer changes off mpv's render thread @luqmanfadlli  \r\n- 1ac93c064 fix(player-ios): stop stuck loads and warn on critically low memory @",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(catalog): handle Simkl source in More Like This \"View all\" @luqmanfadlli\r\n- fix(streams): use multiplatform synchronization @tapframe\r\n- fix(exo): update buffer defaults @tapframe\r\n- update engine libs @tapframe\r\n- fix(ios): hide home indicator during playback @tapframe\r\n- feat(profile): show ",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.2-beta/Nuvio-0.5.2-Enhanced.ipa",
           "size": 68152456
-        },
-        {
-          "version": "0.5.1-beta (Full)",
-          "date": "2026-09-23",
-          "localizedDescription": "- fix: MDBList login @luqmanfadlli \r\n- fix(player): time the movie recommendations to the last two minutes @luqmanfadlli\r\n- fix(navigation): keep the tab bar on Settings sub-pages @luqmanfadlli\r\n- feat(navigation): inline labels on the tablet floating pill @luqmanfadlli\r\n- fix(ios): fix Live TV visi",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.1-beta/Nuvio-0.5.1-Enhanced.ipa",
-          "size": 68031189
         }
       ]
     }
