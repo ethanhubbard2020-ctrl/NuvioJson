@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.9 (Full)",
+          "date": "2026-12-17",
+          "localizedDescription": "## 1.1.0-beta.9 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 0fd2c2881 fix(build): repair compile errors left by the upstream merge @luqmanfadlli  \r\n- 010a009f6 feat(player): open the seek-bar filmstrip in the legacy layout too @luqmanfadlli  \r\n- [i18n(zh): Add Traditional Chinese Transcription for Nuvi",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.9/nuvio-1.1.0-beta.9-enhanced-release.ipa",
+          "size": 100298399
+        },
+        {
           "version": "1.1.0-beta.8 (Full)",
           "date": "2026-12-14",
           "localizedDescription": "## 1.1.0-beta.8 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 18020c2cb fix(build): reconcile the fork with the latest upstream merge @luqmanfadlli  \r\n- 672985072 fix(player): keep Anime4K sharpen modes in their own setting @luqmanfadlli  \r\n- 7febde4b8 fix(anilist): match titles by name when no id mappin",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(player): ignore short clips for tracking @tapframe\r\n- fix(ios): update quickjs to 1.0.15 @tapframe\r\n- feat(ratings): star rating row under details actions, fit icon row, episode badge @luqmanfadlli\r\n- fix(player): reduce buffer durations @tapframe\r\n- fix(details): keep custom posters when retu",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.4-beta/Nuvio-0.5.4-Enhanced.ipa",
           "size": 68808545
-        },
-        {
-          "version": "0.5.3-beta (Full)",
-          "date": "2026-09-27",
-          "localizedDescription": "- fix(ios): restore Now Playing controls by dropping mixWithOthers @luqmanfadlli\r\n- fix(home): use continue watching poster pattern @tapframe\r\n- fix(shuffle): open sheet at full height @tapframe\r\n- fix(details): move shuffle into actions menu @tapframe\r\n- feat(poster): support addon landscape poster",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.3-beta/Nuvio-0.5.3-Enhanced.ipa",
-          "size": 68569946
         }
       ]
     }
