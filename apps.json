@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.11 (Full)",
+          "date": "2026-12-26",
+          "localizedDescription": "## 1.1.0-beta.11 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 99e7cffd8 feat(app): add Enhanced to the launch animation @luqmanfadlli  \r\n- 812ba940f fix(ios): match the launch animation to the chosen app icon (#554) @luqmanfadlli  \r\n- 54630d1a7 fix(watched): keep tracker history when a show gets a new e",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.11/nuvio-1.1.0-beta.11-enhanced-release.ipa",
+          "size": 100831360
+        },
+        {
           "version": "1.1.0-beta.10 (Full)",
           "date": "2026-12-22",
           "localizedDescription": "## 1.1.0-beta.10 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- daca9d0e1 fix(wetrakr): sort the library by date added and tracker order (#544) @luqmanfadlli  \r\n- c026cfde4 feat(library): sort the Cloud library by date added or title @luqmanfadlli  \r\n- 502ee5308 perf(streams): skip queued scrapers of an a",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(settings): restore missing isIos import in AppearanceSettingsPage @luqmanfadlli \r\n- feat(details): use desktop hero layout on tablets @tapframe\r\n- feat(settings): show restart prompt when layout direction changes @tapframe\r\n- fix(ios): declare supported localizations @tapframe\r\n- fix(player): ",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.6-beta/Nuvio-0.5.6-Enhanced.ipa",
           "size": 69320719
-        },
-        {
-          "version": "0.5.5-beta (Full)",
-          "date": "2026-10-01",
-          "localizedDescription": "- feat(visualsubtitlesync) @chrisk325\r\n- feat(i18n): add Bengali (\u09ac\u09be\u0982\u09b2\u09be) language support and UI localization @TanvirSdq\r\n- i18n(el): translate new strings and finish the Greek wording sweep @nosvasedis\r\n- Fix clearlogo + backdrop @skoruppa\r\n- fix(profile): make Profile Insight consistent across dev",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.5-beta/Nuvio-0.5.5-Enhanced.ipa",
-          "size": 69276861
         }
       ]
     }
