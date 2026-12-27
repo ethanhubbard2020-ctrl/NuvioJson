@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0-beta.12 (Full)",
+          "date": "2026-12-27",
+          "localizedDescription": "## 1.1.0-beta.12 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- cbe4e0c37 feat(updater): download iOS updates in the app @luqmanfadlli  \r\n- [fix(logs): hide keys inside addon links (#558)](https://github.com/luqmanfadlli/NuvioMobile-Enhanced/pull/558) @lalith14  \r\n\r\n### Upstream (NuvioMedia/NuvioMobile)\r\n",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.12/nuvio-1.1.0-beta.12-enhanced-release.ipa",
+          "size": 101120527
+        },
+        {
           "version": "1.1.0-beta.11 (Full)",
           "date": "2026-12-26",
           "localizedDescription": "## 1.1.0-beta.11 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 99e7cffd8 feat(app): add Enhanced to the launch animation @luqmanfadlli  \r\n- 812ba940f fix(ios): match the launch animation to the chosen app icon (#554) @luqmanfadlli  \r\n- 54630d1a7 fix(watched): keep tracker history when a show gets a new e",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(buffer): make the java heap large @chrisk325\r\n- feat(player): make the movie recommendation card less intrusive @luqmanfadlli\r\n- feat(player): show buffered range on the seek bar @luqmanfadlli\r\n- fix(whats-new): show all releases on platforms without update channels @luqmanfadlli \r\n- feat: add",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.7-beta/Nuvio-0.5.7-Enhanced.ipa",
           "size": 69669767
-        },
-        {
-          "version": "0.5.6-beta (Full)",
-          "date": "2026-10-03",
-          "localizedDescription": "- fix(settings): restore missing isIos import in AppearanceSettingsPage @luqmanfadlli \r\n- feat(details): use desktop hero layout on tablets @tapframe\r\n- feat(settings): show restart prompt when layout direction changes @tapframe\r\n- fix(ios): declare supported localizations @tapframe\r\n- fix(player): ",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.6-beta/Nuvio-0.5.6-Enhanced.ipa",
-          "size": 69320719
         }
       ]
     }
