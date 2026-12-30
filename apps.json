@@ -17,6 +17,13 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "1.1.0 (Full)",
+          "date": "2026-12-30",
+          "localizedDescription": "# Nuvio Enhanced 1.1.0\r\n\r\nThe second stable release. It brings together everything from 13 betas since 1.0.0, plus the latest changes from upstream Nuvio Mobile. Thank you to everyone who tested, reported bugs and contributed.\r\n\r\n## What's new\r\n\r\n- **SportsHub:** live scores, stats, standings and re",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0/nuvio-1.1.0-enhanced-release.ipa",
+          "size": 101770669
+        },
+        {
           "version": "1.1.0-beta.13 (Full)",
           "date": "2026-12-29",
           "localizedDescription": "## 1.1.0-beta.13 release notes\r\n\r\n### Nuvio Enhanced\r\n\r\n- 19376a702 feat(livetv): cache SportsHub scores and reduce ESPN request @luqmanfadlli  \r\n- 26f7d2b82 feat(livetv): keep sports addon catalogs between app starts @luqmanfadlli  \r\n- 9a95adb26 fix(livetv): make the YouTube replay search more robu",
@@ -218,13 +225,6 @@
           "localizedDescription": "- fix(ios): restore Kotlin/Native build for biometric profile lock @luqmanfadlli \r\n- feat(tracking): add anilist integration with id tracking, scrobbling, and library @chrisk325\r\n- feat(login): add biometric profile lock @jeff25steve\r\n- feat(servers): sync libraries that mix movies and shows @tapfra",
           "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.9-beta/nuvio-0.5.9-enhanced.ipa",
           "size": 70941356
-        },
-        {
-          "version": "0.5.8-beta (Full)",
-          "date": "2026-10-09",
-          "localizedDescription": "- fix(player): hide upstream's Stream Info action in the new layout @luqmanfadlli \r\n- fix(player): keep controls visible while a finger rests on the seek bar @luqmanfadlli\r\n- fix(omdb): only call OMDb for episode ratings on the details page @luqmanfadlli\r\n- feat(player): pick playback speed instead ",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/0.5.8-beta/nuvio-0.5.8-enhanced.ipa",
-          "size": 70490675
         }
       ]
     }
